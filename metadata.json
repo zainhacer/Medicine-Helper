@@ -1,0 +1,5 @@
+{
+  "name": "Medicine Helper",
+  "description": "An accessible, high-contrast app for elderly and visually impaired users to identify medicine and hear instructions in simple Hinglish.",
+  "requestFramePermissions": []
+}
